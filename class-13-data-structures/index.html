@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz | JS Trivia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>📚 JavaScript Trivia Quiz</h1>
+            <div class="stats">
+                <div class="best-score">🏆 Best Score: <span id="bestScore">0</span>/10</div>
+                <div class="current-score">⭐ Current Score: <span id="currentScore">0</span>/10</div>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="question-counter">Question <span id="currentQ">1</span>/<span id="totalQ">10</span></div>
+        </div>
+
+        <!-- Timer -->
+        <div class="timer-container">
+            <div class="timer-label">⏱️ Time Left:</div>
+            <div class="timer-circle" id="timer">15</div>
+        </div>
+
+        <!-- Question Area -->
+        <div class="question-area">
+            <div class="question-text" id="questionText">Loading...</div>
+            <div class="options-list" id="optionsList"></div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="nav-buttons">
+            <button class="nav-btn" id="prevBtn" disabled>◀ Previous</button>
+            <button class="nav-btn" id="nextBtn">Next ▶</button>
+            <button class="nav-btn restart-btn" id="restartBtn">🔄 Restart</button>
+        </div>
+    </div>
+
+    <!-- Result Modal -->
+    <div class="modal" id="resultModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎉 Quiz Complete! 🎉</h2>
+            </div>
+            <div class="modal-body">
+                <div class="final-score">Your Score: <span id="finalScore">0</span>/10</div>
+                <div class="new-best" id="newBestMsg" style="display: none;">🏆 NEW BEST SCORE! 🏆</div>
+                <div class="review-section">
+                    <h3>Answer Review:</h3>
+                    <div id="reviewList"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn" id="closeModal">Take Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
